@@ -498,7 +498,7 @@ Here's the lapse of today's session: [VSK-LPS-14-D14](https://lapse.hackclub.com
 
 # Day 15 — 11.12.2026: Removing AI Assisted Text
 
-A few parts in the journal and expecially were too AI-refined because I got lazy. The reviewer pointed this out, so I decided to get this fixed 'as soon as possible'.
+A few parts in the journal and expecially were too AI-refined because I got lazy. The reviewer pointed this out, so I decided to get this fixed 'as soon as possible' (I know I came back after 5 months).
 
 I fixed the AI-generated parts of day #14 and parts of the earlier days, fixed grammatical mistakes, and updated the information table at the top.
 
@@ -510,8 +510,8 @@ Removed the README's AI-generated content and rewrote some.
 
 Also synced lapses with Hackatime and checked the schematic for one final time.
 
-Here's the lapse of today's session: [VSK-LPS-15-D15]()
+Here's the lapse of today's session: [VSK-LPS-15-D15](https://lapse.hackclub.com/timelapse/YzZpWIUSAsCS)
 
-**Total time spent: 1h 00m**
+**Total time spent: 1h 05m**
 
 ---
