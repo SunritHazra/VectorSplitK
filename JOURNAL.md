@@ -1,5 +1,4 @@
 ---
-
 Title: VectorSplitK
 Author: Sunrit Hazra
 Description: A wireless high-profile 42-key mechanical split keyboard based on the Seeed Studio XIAO nRF52840.
@@ -9,7 +8,6 @@ Updated on: 11-12-2026
 Design Progress: 100%
 PC (Laptop) Used: ASUS Vivobook 15 X540UAR
 Credits: Forge YSWS — Hack Club (USA)
-
 ---
 
 # Day 1 — 30.06.2026: Drawing the Schematic & Assigning Footprints
