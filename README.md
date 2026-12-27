@@ -1,6 +1,6 @@
 # VectorSplitK
 
-An open-source, wireless, high-profile 42-key mechanical split keyboard. Built around the powerful Seeed Studio XIAO nRF52840, the VectorSplitK features an aggressive columnar stagger, custom-modeled flat profile keycaps, and a robust dual-case mechanical assembly. This project is my first split keyboard. The PCB was made entirely in KiCad and the CAD was done in Autodesk Fusion.
+An open-source, wireless, high-profile 42-key mechanical split keyboard. Based around the very capable Seeed Studio XIAO nRF52840, the VectorSplitK has an aggressive columnar stagger, custom-modelled flat-profile keycaps, and a solid dual-case mechanical build. This is my first split keyboard. The PCB was entirely made in KiCad, and the CAD was done in Autodesk Fusion.
 
 > Full day-by-day design log, decisions, and dead ends: [JOURNAL.md](./JOURNAL.md)
 
@@ -26,7 +26,7 @@ An open-source, wireless, high-profile 42-key mechanical split keyboard. Built a
 
 ### 1. Electrical Schematic
 
-The electrical system uses hierarchical sheets in KiCad to define identical left and right sides. It resolves typical multi-sheet duplicate ground issues by utilizing sheet-specific power flags (${SHEETNAME}_GND).
+The electrical system uses hierarchical sheets in KiCad to define the left and right sides as being identical. It deals with the usual problem of having multiple sheets with duplicate ground connections by making use of sheet specific power flags (${SHEETNAME}_GND).
 
 Main Sheet
 
@@ -42,17 +42,17 @@ Right Half Matrix
 
 ### 2. Footprints
 
-- **Switch Footprints:** High-profile `acheron_MXH:MX100H` (1.00u) and `acheron_MXH:MX150H` (1.50u) hotswap-ready switches (42 total, 21 per side).
-- **Diodes:** `Diode_SMD:D_SOD-123` (42 total, 1 per key).
-- **Mounting Holes:** `MountingHole:MountingHole_3.2mm_M3_DIN965_Pad` (8 total, 4 per side).
-- **Resistors:** `Resistor_SMD:R_0805_2012Metric` (4 total, 2 per side).
-- **Integrated Circuit:** `modified-XIAO-nRF52840-SMD:modified-XIAO-nRF52840-SMD` (2 total, 1 per side).
-- **Testing Points:** `TestPoint:TestPoint_Pad_D2.0mm` (4 total, 2 per side).
-- **Mousebites:** Clean PCB snapping using `PCM_marbastlib-various:mousebites_5p5mm_easysnap` (3 break-offs).
+- Switch footprints: High profile acheron_MXH:MX100H (1.00u) and acheron_MXH:MX150H (1.50u) hotswap ready switches (42 total, 21 per side).
+- **Diodes:** `Diode_SMD:D_SOD-123` (42 total, one per key).
+- Mounting Holes: `MountingHole:MountingHole_3.2mm_M3_DIN965_Pad` (8 total, 4 per side).
+- Resistors: `Resistor_SMD:R_0805_2012Metric` (4 total, 2 per side).
+- Integrated Circuit: modified-XIAO-nRF52840-SMD:modified-XIAO-nRF52840-SMD (2 total, 1 per side).
+- Test Points: TestPoint:TestPoint_Pad_D2.0mm (4 total, 2 per side)
+- Mousebites: clean PCB snapping using PCM_marbastlib-various:mousebites_5p5mm_easysnap (3 break-offs).
 
 ### 3. Printed Circuit Board Assembly
 
-Designed for rugged reliability and high-profile ergonomics using the custom footprints above.
+Designed for ruggedness and high profile ergonomics using the custom footprints above.
 
 KiCad PCB Window
 
@@ -78,7 +78,7 @@ KiCad PCBA Back Side
 
 ### 4. Enclosure & CAD Assembly
 
-Designed from scratch in Autodesk Fusion, featuring integrated battery slots, precise USB-C ports, and secure brass threaded insert sockets.
+Designed from scratch in Autodesk Fusion with built in battery slots, precise USB-C ports and secure brass threaded insert sockets.
 
 file structure of fusion
 
@@ -92,9 +92,9 @@ section analysis in fusion showing the screw assembly
 
 <img width="1366" height="733" alt="image" src="https://github.com/user-attachments/assets/e42ffea9-54a8-44b5-b0eb-9a250634d311" />
 
-- **Tolerance Offset:** 0.2 mm case-on-case fit alignment.
-- **Plates:** Structural upper case acts as a switch plate, anchoring switches securely.
-- **Keycaps:** Custom-modeled 1.00u and 1.50u flat profile MX-stem keycaps tailored for 3D printing.
+- Tolerance offset: 0.2mm case on case fit alignment.
+- Plates: the structural upper case forms a switch plate which in turn secures the switches.
+- Keycaps: Custom-modeled 1.00u and 1.50u flat profile MX-stem keycaps, 3D printed.
 - **CAD files:** [`/CAD`](./CAD)
 
 ---
@@ -112,35 +112,35 @@ section analysis in fusion showing the screw assembly
 - [TaoTeChing](https://github.com/sudo-apt-install-tap/TaoTeChing)
 - [OVERRIDE-X3D-Split-Keeb](https://github.com/DevX-Dragon/OVERRIDE-X3D-Split-Keeb)
 
-**Keycap reference model:** [Flat MX Keycaps — Printables](https://www.printables.com/model/467351-flat-mx-keycaps), used as a base to project and re-model custom 1.00u/1.50u profiles.
+**Keycap reference model:** [Flat MX Keycaps — Printables](https://www.printables.com/model/467351-flat-mx-keycaps) used as a base to project and re-model custom 1.00u/1.50u profiles.
 
 ---
 
 ## Design Notes
 
-**Columnar stagger layout:** Switches placed on a 20 mm grid, with board edges drawn 5 mm out from the outermost keys.
+**Columnar stagger layout:** switches on a 20mm grid with the board edges 5mm out from the outermost keys.
 
 **Case construction (Autodesk Fusion):** Built symmetrically — one side of the PCB modeled, then mirrored — with:
 - Screw hubs extruded directly from the PCB's mounting hole positions
 - A battery cavity sized to the WLY394058 LiPo and centered relative to the four mounting screws
 - A USB-C cutout on the lower case wall, offset slightly oversized for clearance
 
-**Keycap modeling:** 1.00u caps built by lofting projected upper/lower faces of a reference keycap, then hollowing and adding a stem + cross-hub. 1.50u caps were derived by splitting the 1.00u shape, spacing the halves 9 mm apart, and bridging the gap. Stem geometry was verified by cutting the actual switch stem shape directly into the keycap model to guarantee fit.
+**Keycap modelling:** 1.00u caps were made by lofting the projected upper and lower faces of a reference keycap, then hollowing out and adding on a stem and cross hub. The 1.50u caps were created by splitting the 1.00u shape, spacing the two halves 9mm apart and bridging the gap. The stem geometry was confirmed by cutting the actual switch stem shape directly into the keycap model to ensure the correct fit.
 
-**Upper case (switch plate):** Modeled by projecting all switch bodies into a sketch, offsetting 1 mm around each switch and 1.5 mm along the walls, then extruding to the wall thickness (4.05 mm) with screw-hole pillars extended up from the PCB. Outer walls were thinned via a −0.8 mm facial offset on the curved edges for a lighter profile. Corner/cutout dimensions (14.70 × 14.70 mm switch openings, 0.705 mm corner radius) were carried over from the author's earlier hackpad build.
+**Upper case (switch plate):** Projected all the switch bodies into the sketch, offsetted 1mm around each switch and 1.5mm along the walls and then extruded to the wall thickness (4.05mm) with the screw hole pillars extending up from the PCB. The outer walls were facia offset by -0.8mm on the curved edges to give a lighter profile. The corner/cutout dimensions (14.70 x 14.70mm switch openings, 0.705mm corner radius) were taken directly from the author's earlier hackpad build.
 
-**Design refinements:** The SoC position, PCB mounting holes, and upper-case mounting holes were all iterated to (1) clear the USB-C cable path symmetrically on both halves, (2) keep mounting holes equidistant from the three nearest switches for insert clearance, and (3) keep the upper-case screw geometry in sync with the final PCB layout.
+* Design refinements: the SoC position, the PCB mount holes and the upper case mount holes were all tweaked to: (1) clear the USB-C cable path symmetrically on both halves, (2) keep the mount holes equidistant from the three nearest switches for insert clearance and (3) keep the upper case screw geometry in line with the final PCB layout.
 
 ---
 
 ## Fabrication & Testing
 
-- **Electrical Rule Check (ERC)** run after schematic completion to catch connection errors before layout.
-- **Design Rule Check (DRC)** run after routing, with remaining clearance/edge errors resolved before export.
-- **Silkscreen:** Front Fab and Back Fab converted to Back Silkscreen; User.Drawings converted to Front Silkscreen and User.Eco1 to Back Silkscreen; testing points manually labeled and text centered relative to switches. Author name, project name, and build month/year added to the front silkscreen for the final revision.
-- **Gerber export:** Full fabrication output exported as `VectorSplitK_Gerber.zip`.
-- **Fab test:** Gerbers test-uploaded to JLCPCB to validate manufacturability ahead of ordering.
-- **STEP export:** PCB exported at multiple levels of detail (full detail for reference, minimal/simplified for clean CAD import) to support Fusion 360 case modeling.
+- ERC (Electrical Rule Check) is run after the schematic is complete to pick up any connection errors prior to layout.
+- DRC run after routing with any remaining clearance/edge issues all sorted prior to export.
+- Silkscreen: Front Fab and Back Fab to Back Silkscreen; User.Drawings to Front Silkscreen and User.Eco1 to Back Silkscreen; testing points manually labelled and text centred up with respect to the switches. Author name, project name and build month/year all added to the front silkscreen for the final rev.
+- Gerber export: full fabrication output exported as VectorSplitK_Gerber.zip
+- Fab test: Gerbers uploaded to JLCPCB to check manufacturability prior to ordering.
+- STEP export: PCB exported at a range of levels of detail (full detail for reference, minimal/simplified for clean CAD import) to support the Fusion 360 case modelling.
 
 ---
 
@@ -177,15 +177,15 @@ Full sourcing sheet with vendors and pricing: [`/Bill of Materials`](<./Bill of 
 
 ## AI as a Design Collaborator
 
-While the hardware engineering, PCB routing, firmware architecture, and 3D CAD modeling were completed manually, AI (Gemini, ChatGPT, and Claude) was used as a technical assistant throughout the project—not to generate designs, but to help research, troubleshoot, validate decisions, and improve documentation.
+The hardware engineering, PCB routing, firmware architecture and 3D CAD were all done manually. AI (Gemini, ChatGPT and Claude) was used as a technical assistant throughout the project (not to generate any designs at all) to help with research, troubleshooting, validating decisions and improving the documentation.
 
-- **Brainstorming:** Helped refine the project name (**VectorSplitK**).
-- **Research & Validation:** Verified switch footprints, component choices, and battery selection.
-- **Debugging:** Assisted in resolving KiCad schematic and hierarchical-sheet issues.
-- **Design Review:** Discussed engineering trade-offs, BOM costs, and manufacturing decisions.
-- **Documentation:** Improved the project's technical documentation.
+- Brainstorming: helped to finalise the project name (VectorSplitK).
+- Research & validation: verified the switch footprints, component selection and battery choice.
+- Debugging: helped to sort out the KiCad schematic and hierarchical sheet issues.
+- Design review: engineering trade-offs, BOM costs and manufacturing decisions all discussed.
+- Documentation: improved the project's technical documentation.
 
-> **Project Integrity:** All schematics, PCB layouts, routing, CAD models, and mechanical design were created manually in KiCad and Autodesk Fusion. AI was used only for research, troubleshooting, review, firmware guidance, and documentation.
+Project Integrity: all the schematics, PCB layouts, routing, CAD models and mechanical design were done manually in KiCad and Autodesk Fusion. AI was only used for research, troubleshooting, review, firmware guidance and documentation.
 
 ---
 
