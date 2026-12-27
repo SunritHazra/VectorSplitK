@@ -513,13 +513,3 @@ Here's the lapse of today's session: [VSK-LPS-15-D15](https://lapse.hackclub.com
 **Total time spent: 1h 05m**
 
 ---
-
-# Day 16 — 27.12.2026: 
-
-
-
-Here's the lapse of today's session: [VSK-LPS-16-D16]()
-
-**Total time spent: 0h 00m**
-
----
